@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Wyjazd",
+    "slug": "wyjazd",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "pl.slyk.wyjazd",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Wyjazd używa pozycji, gdy aplikacja jest otwarta, żeby pokazać stadiony i kibiców w okolicy."
+      }
+    },
+    "android": {
+      "package": "pl.slyk.wyjazd",
+      "permissions": ["ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION"],
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Wyjazd używa pozycji, gdy aplikacja jest otwarta, żeby pokazać stadiony i kibiców w okolicy."
+        }
+      ]
+    ]
+  }
+}

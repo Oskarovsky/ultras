@@ -1,0 +1,6 @@
+server/wyjazd.db
+server/wyjazd
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+.DS_Store
